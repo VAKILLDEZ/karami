@@ -44,7 +44,7 @@ export function About() {
             <Reveal delay={0.08}>
               <h2 className="text-3xl md:text-5xl font-extrabold leading-tight text-stone-100">
                 وکیل با تجربه دزفول؛
-                <span className="text-gold-gradient"> از کارشناسی دادگاه تا وکالت پایه یک</span>
+                <span className="text-gold-gradient"> از سال ۱۳۹۲ تا وکالت پایه یک</span>
               </h2>
             </Reveal>
 
@@ -53,15 +53,15 @@ export function About() {
                 <Quote className="absolute top-6 left-6 h-8 w-8 text-gold-500/25" aria-hidden="true" />
                 <p className="text-base md:text-lg leading-9 text-stone-300">
                   وکیل پایه یک دادگستری با کارشناسی ارشد حقوق خصوصی و بیش از ۱۲ سال تجربه عملی
-                  از سال <strong className="text-gold-300">۱۳۹۲</strong> تا امروز در محیط‌های قضایی،
-                  کارشناسی و وکالتی. دارای سابقه همکاری با کارشناس دادگاه و وکیل دادگستری،
-                  با شناخت دقیق از فرآیند رسیدگی، ارزیابی ادله، کارشناسی پرونده و دفاع حقوقی.
+                  از سال <strong className="text-gold-300">۱۳۹۲</strong> تا امروز در محیط‌های قضایی و وکالتی.
+                  دارای سابقه همکاری با وکیل دادگستری،
+                  با شناخت دقیق از فرآیند رسیدگی، ارزیابی ادله و دفاع حقوقی.
                 </p>
                 <p className="mt-5 text-base md:text-lg leading-9 text-stone-400">
                   توانمند در مدیریت پرونده از مرحله مشاوره اولیه و تنظیم دادخواست تا حضور در
                   دادگاه و پیگیری اجرای حکم؛ با تمرکز حرفه‌ای بر حقوق خصوصی، قراردادها،
                   دعاوی ملکی، دعاوی خانوادگی و مطالبات. این تجربه چندلایه به من کمک می‌کند
-                  پرونده شما را از دید یک قاضی، کارشناس و وکیل، هم‌زمان تحلیل کنم.
+                  پرونده شما را از دید یک قاضی و وکیل، هم‌زمان تحلیل کنم.
                 </p>
               </div>
             </Reveal>

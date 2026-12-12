@@ -8,7 +8,7 @@
 # ---------------------------------------------------------------------------
 set -euo pipefail
 
-OWNER="${OWNER:-vakildez}"
+OWNER="${OWNER:-vakilldez}"
 REPO="${REPO:-karami}"
 SITE_URL="${SITE_URL:-https://$OWNER.github.io/$REPO/}"
 TOKEN="${GITHUB_TOKEN:?GITHUB_TOKEN is required}"
