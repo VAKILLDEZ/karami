@@ -94,7 +94,7 @@ export function Contact() {
         `شماره تماس: ${form.phone}\n` +
         `موضوع پرونده: ${form.subject}\n` +
         `شرح موضوع: ${form.message}`;
-      window.open(`https://wa.me/989391806355?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+      window.open(`https://wa.me/989166547537?text=${encodeURIComponent(text)}`, "_blank", "noopener");
       toast.info("درخواست شما در واتس‌اپ آماده شد؛ ارسال پیام را تأیید کنید تا در اولین فرصت پیگیری شود.");
       setForm(INITIAL);
     } finally {
@@ -118,7 +118,7 @@ export function Contact() {
           <div className="flex flex-col gap-5 order-2 lg:order-1">
             <Reveal>
               <a
-                href="tel:+989391806355"
+                href="tel:+989166547537"
                 className="card-sheen group flex items-center gap-4 rounded-3xl border border-gold-500/30 bg-gradient-to-l from-gold-500/12 to-transparent p-6 transition-all duration-500 hover:border-gold-400/60 hover:shadow-[0_20px_50px_-20px_rgba(201,162,75,0.5)]"
               >
                 <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-gold-500/15 border border-gold-500/35 transition-transform duration-500 group-hover:scale-110">
@@ -127,7 +127,7 @@ export function Contact() {
                 <span>
                   <span className="block text-sm text-stone-400">تماس مستقیم با وکیل</span>
                   <span className="block mt-1 text-2xl font-extrabold tracking-wider text-gold-200" dir="ltr">
-                    ۰۹۳۹ ۱۸۰ ۶۳۵۵
+                    ۰۹۱۶ ۶۵۴ ۷۵۳۷
                   </span>
                 </span>
               </a>

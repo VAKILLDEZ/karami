@@ -81,11 +81,11 @@ export function Navbar() {
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-3">
             <a
-              href="tel:+989391806355"
+              href="tel:+989166547537"
               className="flex items-center gap-2 rounded-full border border-gold-500/40 px-4 py-2 text-sm text-gold-300 hover:bg-gold-500/10 transition-colors"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
-              <span dir="ltr">۰۹۳۹ ۱۸۰ ۶۳۵۵</span>
+              <span dir="ltr">۰۹۱۶ ۶۵۴ ۷۵۳۷</span>
             </a>
             <a
               href="#contact"
@@ -134,11 +134,11 @@ export function Navbar() {
                 </motion.a>
               ))}
               <a
-                href="tel:+989391806355"
+                href="tel:+989166547537"
                 className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-gradient-to-l from-gold-600 to-gold-400 px-5 py-3.5 font-bold text-ink-950"
               >
                 <Phone className="h-4 w-4" aria-hidden="true" />
-                تماس: <span dir="ltr">۰۹۳۹ ۱۸۰ ۶۳۵۵</span>
+                تماس: <span dir="ltr">۰۹۱۶ ۶۵۴ ۷۵۳۷</span>
               </a>
             </div>
           </motion.nav>

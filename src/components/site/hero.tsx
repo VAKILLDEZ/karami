@@ -163,11 +163,11 @@ export function Hero() {
                 <ArrowLeft className="h-5 w-5 transition-transform duration-300 group-hover:-translate-x-1" aria-hidden="true" />
               </a>
               <a
-                href="tel:+989391806355"
+                href="tel:+989166547537"
                 className="inline-flex items-center justify-center gap-2 rounded-2xl border border-gold-500/45 bg-ink-900/60 px-7 py-4 font-bold text-gold-300 hover:bg-gold-500/10 hover:border-gold-400 transition-all min-h-[52px]"
               >
                 <Phone className="h-5 w-5" aria-hidden="true" />
-                <span dir="ltr">۰۹۳۹ ۱۸۰ ۶۳۵۵</span>
+                <span dir="ltr">۰۹۱۶ ۶۵۴ ۷۵۳۷</span>
               </a>
             </motion.div>
 

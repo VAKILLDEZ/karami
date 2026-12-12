@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
 
     const phone = phoneRaw.replace(/[\s-]/g, "").replace(/^\+98/, "0").replace(/^98/, "0");
     if (!/^09\d{9}$/.test(phone)) {
-      errors.phone = "شماره موبایل معتبر نیست (مثال: ۰۹۳۹۱۸۰۶۳۵۵).";
+      errors.phone = "شماره موبایل معتبر نیست (مثال: ۰۹۱۶۶۵۴۷۵۳۷).";
     }
 
     if (!SUBJECTS.includes(subject)) {

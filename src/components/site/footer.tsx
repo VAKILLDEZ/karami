@@ -67,9 +67,9 @@ export function Footer() {
             <h3 className="font-bold text-stone-100 mb-4">اطلاعات تماس</h3>
             <ul className="space-y-3.5 text-sm">
               <li>
-                <a href="tel:+989391806355" className="flex items-center gap-2.5 text-stone-300 hover:text-gold-300 transition-colors">
+                <a href="tel:+989166547537" className="flex items-center gap-2.5 text-stone-300 hover:text-gold-300 transition-colors">
                   <Phone className="h-4 w-4 text-gold-400" aria-hidden="true" />
-                  <span dir="ltr" className="tracking-wider">۰۹۳۹ ۱۸۰ ۶۳۵۵</span>
+                  <span dir="ltr" className="tracking-wider">۰۹۱۶ ۶۵۴ ۷۵۳۷</span>
                 </a>
               </li>
               <li className="flex items-start gap-2.5 text-stone-400 leading-7">

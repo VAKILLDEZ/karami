@@ -52,11 +52,11 @@ export function CtaBanner() {
                 className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4"
               >
                 <a
-                  href="tel:+989391806355"
+                  href="tel:+989166547537"
                   className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-l from-gold-600 via-gold-500 to-gold-400 px-8 py-4 font-bold text-ink-950 shadow-[0_10px_36px_-8px_rgba(201,162,75,0.6)] hover:-translate-y-0.5 hover:shadow-[0_14px_44px_-8px_rgba(201,162,75,0.8)] transition-all min-h-[52px]"
                 >
                   <Phone className="h-5 w-5" aria-hidden="true" />
-                  تماس مستقیم: <span dir="ltr">۰۹۳۹ ۱۸۰ ۶۳۵۵</span>
+                  تماس مستقیم: <span dir="ltr">۰۹۱۶ ۶۵۴ ۷۵۳۷</span>
                 </a>
                 <a
                   href="#contact"

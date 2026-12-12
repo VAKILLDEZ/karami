@@ -175,8 +175,8 @@ export function LegalTips() {
           <p className="mt-8 text-center text-xs md:text-sm text-stone-500 leading-7 max-w-3xl mx-auto">
             مطالب این بخش صرفاً جهت آگاهی عمومی است و جایگزین مشاوره تخصصی بر اساس شرایط اختصاصی هر پرونده نیست.
             برای تحلیل دقیق موضوع، با شماره{" "}
-            <a href="tel:+989391806355" className="text-gold-400 font-bold hover:text-gold-300" dir="ltr">
-              ۰۹۳۹۱۸۰۶۳۵۵
+            <a href="tel:+989166547537" className="text-gold-400 font-bold hover:text-gold-300" dir="ltr">
+              ۰۹۱۶۶۵۴۷۵۳۷
             </a>{" "}
             تماس بگیرید.
           </p>
