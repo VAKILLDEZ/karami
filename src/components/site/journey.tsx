@@ -7,7 +7,7 @@ import { SectionHeading, Reveal } from "./reveal";
 
 const TIMELINE = [
   {
-    period: "۱۴۰۲ تاکنون",
+    period: "فعالیت فعلی",
     title: "وکیل پایه یک دادگستری",
     org: "فعالیت مستقل | دزفول",
     current: true,
@@ -19,7 +19,7 @@ const TIMELINE = [
     ],
   },
   {
-    period: "۱۴۰۰ تا ۱۴۰۲",
+    period: "سابقه فعالیت",
     title: "همکاری تخصصی با وکیل دادگستری",
     org: "دفتر وکالت",
     current: false,
@@ -30,7 +30,7 @@ const TIMELINE = [
     ],
   },
   {
-    period: "۱۳۹۶ تا ۱۴۰۰",
+    period: "سابقه فعالیت",
     title: "فعالیت حرفه‌ای در امور قضایی و حقوقی",
     org: "محیط قضایی و دفتر وکالت",
     current: false,
@@ -41,7 +41,7 @@ const TIMELINE = [
     ],
   },
   {
-    period: "۱۳۹۲ تا ۱۳۹۶",
+    period: "سابقه فعالیت",
     title: "آغاز فعالیت حرفه‌ای در محیط قضایی",
     org: "محیط قضایی",
     current: false,
@@ -68,8 +68,8 @@ export function Journey() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="سوابق حرفه‌ای"
-          title="سابقه کار حقوقی از سال ۱۳۹۲ تا امروز"
-          description="مسیر حرفه‌ای من از سال ۱۳۹۲ در محیط قضایی آغاز شد، در دفتر وکالت ادامه یافت و امروز به وکالت مستقل پایه یک رسیده است؛ بیش از ۱۲ سال تجربه عملی در امور حقوقی و قضایی."
+          title="سابقه فعالیت حرفه‌ای"
+          description="مسیر حرفه‌ای من با فعالیت در محیط قضایی آغاز شد، در دفتر وکالت ادامه یافت و به وکالت مستقل پایه یک رسید؛ سابقه فعالیت در امور حقوقی و قضایی."
         />
 
         <div ref={lineRef} className="relative">
@@ -83,7 +83,7 @@ export function Journey() {
 
           <ol className="space-y-10 md:space-y-12">
             {TIMELINE.map((item, i) => (
-              <li key={item.period} className="relative pr-16 md:pr-24">
+              <li key={item.title} className="relative pr-16 md:pr-24">
                 {/* Node dot */}
                 <motion.span
                   initial={{ scale: 0 }}

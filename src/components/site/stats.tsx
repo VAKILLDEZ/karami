@@ -12,10 +12,10 @@ type Stat = {
 };
 
 const STATS: Stat[] = [
-  { value: 1392, label: "شروع سابقه حرفه‌ای در محیط قضایی" },
-  { value: 12, suffix: "+", label: "سال تجربه حقوقی؛ از ۱۳۹۲ تا امروز" },
-  { value: 1402, label: "آغاز وکالت مستقل با پروانه پایه یک" },
+  { plain: "سابقه فعالیت", label: "در محیط‌های قضایی و وکالتی" },
   { value: 6, label: "حوزه تمرکز و تخصص حرفه‌ای" },
+  { value: 4, label: "مرحله مدیریت پرونده؛ از مشاوره تا اجرای حکم" },
+  { plain: "پذیرش پرونده", label: "در دزفول و سراسر استان خوزستان" },
 ];
 
 /** Animated number that renders Persian digits */
@@ -62,7 +62,13 @@ export function Stats() {
                 className="flex h-full flex-col items-center gap-2 px-4 py-10 md:py-12 text-center"
               >
                 <span className="text-3xl md:text-5xl font-extrabold text-gold-gradient">
-                  <Counter value={stat.value} suffix={stat.suffix} />
+                  {stat.plain ? (
+                    <span className="text-2xl md:text-4xl leading-10" dir="rtl">
+                      {stat.plain}
+                    </span>
+                  ) : (
+                    <Counter value={stat.value} suffix={stat.suffix} />
+                  )}
                 </span>
                 <span className="text-xs md:text-sm text-stone-400 leading-6 max-w-[16rem]">
                   {stat.label}
