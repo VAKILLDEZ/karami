@@ -7,7 +7,7 @@ import { SectionHeading, Reveal } from "./reveal";
 
 const TIMELINE = [
   {
-    period: "فعالیت فعلی",
+    period: "اکنون",
     title: "وکیل پایه یک دادگستری",
     org: "فعالیت مستقل | دزفول",
     current: true,
