@@ -43,7 +43,7 @@ export function About() {
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="text-3xl md:text-5xl font-extrabold leading-tight text-stone-100">
-                وکیل با تجربه دزفول؛
+                بهترین وکیل دزفول؛
                 <span className="text-gold-gradient"> با سابقه فعالیت در امور حقوقی و قضایی</span>
               </h2>
             </Reveal>

@@ -38,7 +38,7 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-4 text-sm leading-7 text-stone-400 max-w-sm">
-              وکیل با تجربه دزفول با سابقه فعالیت در امور حقوقی و قضایی؛
+              بهترین وکیل دزفول با سابقه فعالیت در امور حقوقی و قضایی؛
               مشاوره حقوقی، پذیرش و مدیریت پرونده‌های حقوق خصوصی، قراردادها، دعاوی ملکی
               و خانوادگی، مطالبات و اجرای احکام در دزفول و استان خوزستان.
             </p>
@@ -83,7 +83,7 @@ export function Footer() {
         <div className="mt-10 gold-hairline" aria-hidden="true" />
 
         <div className="pt-6 pb-16 sm:pb-0 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
-          <p>© {getFaYear()} افسانه کرمی — وکیل با تجربه دزفول، وکیل پایه یک دادگستری. تمامی حقوق محفوظ است.</p>
+          <p>© {getFaYear()} افسانه کرمی — بهترین وکیل دزفول، وکیل پایه یک دادگستری. تمامی حقوق محفوظ است.</p>
           <p>پذیرش پرونده و مشاوره حقوقی در دزفول و استان خوزستان</p>
         </div>
       </div>
